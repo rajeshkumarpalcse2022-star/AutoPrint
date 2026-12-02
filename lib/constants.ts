@@ -1,0 +1,13 @@
+export const MAX_FILE_BYTES = 25 * 1024 * 1024;
+export const MAX_PAGES = 500;
+export const MIN_COPIES = 1;
+export const MAX_COPIES = 99;
+export const DEFAULT_AUTO_DELETE_HOURS = 24;
+export const SESSION_COOKIE = "autoprint_session";
+export const ADMIN_COOKIE = "autoprint_admin";
+export const ALLOWED_FORMATS = ["pdf", "jpg", "jpeg", "png"] as const;
+export const PAPER_SIZES = ["A4", "A3"] as const;
+export const PAYMENT_HOLD_MINUTES = 30;
+export const AGENT_ONLINE_WINDOW_SECONDS = 90;
+export const PUBLIC_UPLOAD_EXPIRY_HOURS = 3;
+export const STALE_PRINT_MINUTES = 20;

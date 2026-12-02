@@ -1,0 +1,35 @@
+# dependencies
+/node_modules
+/agent/node_modules
+
+# next
+/.next/
+/out/
+next-env.d.ts
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+*.log
+
+# env files
+.env
+.env.local
+.env*.local
+agent/.env
+
+# PDF.js worker copied by postinstall
+/public/pdf.worker.min.mjs
+
+# temp agent files
+agent/temp/
+agent/dist/
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
